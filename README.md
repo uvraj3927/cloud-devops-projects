@@ -13,12 +13,12 @@ A curated, step-by-step progression of my hands-on **AWS, Linux, Infrastructure 
 
 | Step | Project | Focus Area | Key Stack |
 | :--- | :--- | :--- | :--- |
-| **01** | [terraform-aws-beginner](https://github.com/YOUR-USERNAME/terraform-aws-beginner) | IaC & Core Compute/Storage | Terraform, AWS EC2, S3 |
-| **02** | [Cloud-Native-Modular-AWS-VPC](https://github.com/YOUR-USERNAME/Cloud-Native-Modular-AWS-VPC) | Cloud Network Isolation | AWS VPC, Subnets, Routing |
-| **03** | [automated-backup-system](https://github.com/YOUR-USERNAME/automated-backup-system) | Linux Automation & S3 | Linux, Systemd, Restic, AWS S3 |
-| **04** | [aws-serverless-auth-app](https://github.com/YOUR-USERNAME/aws-serverless-auth-app) | Serverless Auth Flows | AWS Lambda, API Gateway, JS |
-| **05** | [Restaurent-Booking-system](https://github.com/YOUR-USERNAME/Restaurent-Booking-system) | **Flagship:** Full-Stack VPC + RDS | Terraform, VPC, EC2, RDS MySQL, Flask |
-| **06** | [craftnest-aws-serverless](https://github.com/YOUR-USERNAME/craftnest-aws-serverless) | **Flagship:** Serverless E-Commerce | S3 Hosting, API Gateway, Lambda, DynamoDB, CloudWatch |
+| **01** | [terraform-aws-beginner](https://github.com/uvraj3927/terraform-aws-beginner) | IaC & Core Compute/Storage | Terraform, AWS EC2, S3 |
+| **02** | [Cloud-Native-Modular-AWS-VPC](https://github.com/uvraj3927/Cloud-Native-Modular-AWS-VPC) | Cloud Network Isolation | AWS VPC, Subnets, Routing |
+| **03** | [automated-backup-system](https://github.com/uvraj3927/automated-backup-system) | Linux Automation & S3 | Linux, Systemd, Restic, AWS S3 |
+| **04** | [aws-serverless-auth-app](https://github.com/uvraj3927/aws-serverless-auth-app) | Serverless Auth Flows | AWS Lambda, API Gateway, JS |
+| **05** | [Restaurent-Booking-system](https://github.com/uvraj3927/Restaurent-Booking-system) | **Flagship:** Full-Stack VPC + RDS | Terraform, VPC, EC2, RDS MySQL, Flask |
+| **06** | [craftnest-aws-serverless](https://github.com/uvraj3927/craftnest-aws-serverless) | **Flagship:** Serverless E-Commerce | S3 Hosting, API Gateway, Lambda, DynamoDB, CloudWatch |
 
 ---
 
